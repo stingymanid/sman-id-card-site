@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STINGY MEN ASSOCIATION OF NIGERIA (SMAN)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #0a7d32;
+    }
+    .container {
+      max-width: 400px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background: #0a7d32;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    .id-card {
+      margin-top: 20px;
+      border: 2px solid #0a7d32;
+      padding: 10px;
+      border-radius: 10px;
+      background: #e9f5ee;
+      display: none;
+    }
+    .id-header {
+      text-align: center;
+      font-weight: bold;
+      color: #0a7d32;
+    }
+    .flag {
+      text-align: center;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+  <h1>STINGY MEN ASSOCIATION OF NIGERIA</h1>  <div class="container">
+    <label>Full Name</label>
+    <input id="name" type="text" placeholder="Enter full name" /><label>State</label>
+<input id="state" type="text" placeholder="Enter state" />
+
+<label>Member ID</label>
+<input id="memberId" type="text" placeholder="SMAN-0001" />
+
+<button onclick="generateID()">Generate ID Card</button>
+
+<div class="id-card" id="idCard">
+  <div class="id-header">STINGY MEN ASSOCIATION OF NIGERIA</div>
+  <div class="flag">🇳🇬</div>
+  <p><strong>Name:</strong> <span id="cName"></span></p>
+  <p><strong>State:</strong> <span id="cState"></span></p>
+  <p><strong>ID No:</strong> <span id="cId"></span></p>
+  <p><em>Official Member</em></p>
+</div>
+
+  </div>  <script>
+    function generateID() {
+      document.getElementById('cName').innerText = document.getElementById('name').value;
+      document.getElementById('cState').innerText = document.getElementById('state').value;
+      document.getElementById('cId').innerText = document.getElementById('memberId').value;
+      document.getElementById('idCard').style.display = 'block';
+    }
+  </script></body>
+</html>
